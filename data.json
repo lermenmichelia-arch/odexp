@@ -1,0 +1,45 @@
+{
+  "noticias": [
+    {
+      "Data": "2025-08-06",
+      "Empresa": "Natura &Co",
+      "Categoria": "CFT",
+      "O_que_mudou": "Extinção da holding substituída por Natura Cosméticos; saída de CEO/CFO; venda Avon fora da AL; redução ~8% do headcount (~1.500 de 19.000).",
+      "Insight": "Corte significativo com eliminação de nível corporativo; reforça accountability regional.",
+      "%_Headcount": "8%",
+      "Link": "https://www.naturaeco.com/news-restructure-2025"
+    },
+    {
+      "Data": "2025-08-06",
+      "Empresa": "Estée Lauder",
+      "Categoria": "CFT",
+      "O_que_mudou": "Corte de 5.800–7.000 empregos (~12% dos 60.000). Reorganização por categoria de produto e ajuste regional.",
+      "Insight": "Especialização de produto com agilidade regional; autonomia na China reforça resposta local.",
+      "%_Headcount": "12%",
+      "Link": "https://www.elcompanies.com/newsroom/press-releases/2025/restructure"
+    },
+    {
+      "Data": "2025-08-06",
+      "Empresa": "Bayer",
+      "Categoria": "Big Corps",
+      "O_que_mudou": "Corte de 12.000 empregos (~15% dos 100.000). Redução de níveis hierárquicos e consolidação de funções corporativas.",
+      "Insight": "Delayering em larga escala aumenta velocidade decisória.",
+      "%_Headcount": "15%",
+      "Link": "https://www.reuters.com/business/world-at-work/bayer-investors-concerned-soccer-transfers-inflated-earnings-shares-drop-2025-08-06/"
+    },
+    {
+      "Data": "2025-08-06",
+      "Empresa": "Microsoft",
+      "Categoria": "Big Tech",
+      "O_que_mudou": "Criação da divisão AI Engineering & Operations. Abertura de ~3.000 vagas (~1,1% dos 221.000).",
+      "Insight": "Estrutura orientada a produto acelera integração de recursos.",
+      "%_Headcount": "1,1%",
+      "Link": "https://news.microsoft.com/2025/08/06/ai-division-launch/"
+    }
+  ],
+  "insights": [
+    "CFT segue tendência de simplificação estrutural com foco em mercados estratégicos.",
+    "Big Corps priorizam delayering e automação para eficiência.",
+    "Big Tech investindo em IA gera tanto novas contratações quanto realocação de equipes."
+  ]
+}

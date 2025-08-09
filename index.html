@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Atualizações Org Design</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Atualizações Org Design</h1>
+    <table id="news-table">
+        <thead>
+            <tr>
+                <th>Data</th>
+                <th>Empresa</th>
+                <th>Categoria</th>
+                <th>O que mudou</th>
+                <th>Insight</th>
+                <th>% Headcount</th>
+                <th>Link</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+    <div id="insights">
+        <h2>Principais Insights</h2>
+        <ul id="insights-list"></ul>
+    </div>
+
+    <script>
+        fetch('data.json')
+            .then(response => response.json())
+            .then(data => {
+                const tbody = document.querySelector("#news-table tbody");
+                data.noticias.forEach(n => {
+                    const row = document.createElement("tr");
+                    row.innerHTML = `
+                        <td>${n.Data}</td>
+                        <td>${n.Empresa}</td>
+                        <td>${n.Categoria}</td>
+                        <td>${n.O_que_mudou}</td>
+                        <td>${n.Insight}</td>
+                        <td>${n["%_Headcount"]}</td>
+                        <td><a href="${n.Link}" target="_blank">Ler mais</a></td>
+                    `;
+                    tbody.appendChild(row);
+                });
+
+                const insightsList = document.getElementById("insights-list");
+                data.insights.forEach(ins => {
+                    const li = document.createElement("li");
+                    li.textContent = ins;
+                    insightsList.appendChild(li);
+                });
+            });
+    </script>
+</body>
+</html>

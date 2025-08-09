@@ -1,0 +1,10 @@
+
+body { font-family: Arial, sans-serif; margin: 20px; background-color: #f9f9f9; }
+h1 { color: #0C2340; }
+table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+th, td { border: 1px solid #ddd; padding: 8px; }
+th { background-color: #0C2340; color: white; }
+tr:nth-child(even) { background-color: #f2f2f2; }
+a { color: #0645AD; text-decoration: none; }
+a:hover { text-decoration: underline; }
+#insights { margin-top: 40px; padding: 10px; background: #fff; border: 1px solid #ddd; }
